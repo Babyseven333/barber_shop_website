@@ -1,0 +1,6 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# Plain static site: no framework, no package manager, no build command.
+# The site lives in the barber_shop_website folder, not at the repository root.
+[build]
+  publish = "barber_shop_website"
